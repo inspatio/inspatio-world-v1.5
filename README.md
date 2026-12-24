@@ -3,7 +3,7 @@
 
 [![HuggingFace](https://img.shields.io/badge/HuggingFace-Model-yellow?logo=huggingface)](https://huggingface.co/inspatio/world-1.5)
 [![Project Page](https://img.shields.io/badge/Project-Page-green)](https://inspatio.github.io/inspatio-world-1.5/)
-[![License](https://img.shields.io/badge/License-Apache--2.0-orange)](https://github.com/inspatio/inspatio-world/blob/main/LICENSE)
+[![License](https://img.shields.io/badge/License-Apache--2.0-orange)](./LICENSE)
 [![arXiv](https://img.shields.io/badge/arXiv-2604.07209-b31b1b)](https://arxiv.org/abs/2604.07209)
 [![Live Demo](https://img.shields.io/badge/Live-Demo-blue?logo=googlechrome&logoColor=white)](https://world.inspatio.com/)
 
@@ -96,7 +96,9 @@ the estimated source cameras.
 
 ## License
 
-This project is licensed under the [Apache-2.0 License](https://github.com/inspatio/inspatio-world/blob/main/LICENSE). Note that this license only applies to code in our library; dependencies such as [Depth-Anything-3](https://github.com/ByteDance-Seed/depth-anything-3) are separately licensed.
+The InSpatio-World 1.5 source code and [model weights](https://huggingface.co/inspatio/world-1.5) are licensed under the [Apache License 2.0](./LICENSE).
+
+Third-party components, including [Wan2.1](https://huggingface.co/Wan-AI/Wan2.1-T2V-1.3B) and [Depth Anything 3](https://huggingface.co/depth-anything/DA3NESTED-GIANT-LARGE), remain subject to their respective licenses.
 
 ---
 
